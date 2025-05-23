@@ -1,12 +1,11 @@
-The [missing metrics metric](https://quality-time.readthedocs.io/en/latest/reference.html#missing-metrics) can be very powerful.
-	The user should be aware
-	this is another **edit**
+The [missing metrics metric](https://quality-time.readthedocs.io/en/latest/reference.html#missing-metrics) can be very useful as it provides insights in the capabilities of Quality-time that are not utilised in the current report..
 
 This metric can be used to notify the user if there are metrics in your report/subject, that could be added to provide more valuable insights.
 
 To do this properly, the user should tell Quality-time what stack is being used.
+The development team should first run thought the below list to identify which sources they use, before they can effectively configure the missing metrics metric.
 
-Below is the list of possible sources.
+The list of possible sources Quality-time can connect to.
 - [Sources](https://quality-time.readthedocs.io/en/latest/reference.html#sources)
     - [Anchore](https://quality-time.readthedocs.io/en/latest/reference.html#anchore)
     - [Anchore Jenkins plugin](https://quality-time.readthedocs.io/en/latest/reference.html#anchore-jenkins-plugin)
