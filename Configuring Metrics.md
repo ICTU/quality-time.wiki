@@ -5,7 +5,7 @@ Tips to configure metrics.
 When configuring sources it is helpful if the name describes both the source type and the location.
 For instance, if you use an artefact stored in a GitLab pipeline job, give it the name: 
 > results.json (on GitLab)
-## Source Version
+## Source Version Metric
 For all tools in your stack you want to validate if you are running the latest version.
 
 While Quality-time is able to retrieve the current version of sources, it cannot determine if it is the latest.
