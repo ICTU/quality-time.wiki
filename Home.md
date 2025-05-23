@@ -11,5 +11,5 @@ Although the [official documentation](https://quality-time.readthedocs.io/en/lat
 This wiki complements the official documentation by offering practical guidance on how to get started, apply team agreements, define ways of working, and incorporate non-functional quality targets into quality reports.
 Although this wiki is primarily maintained by employees of the Dutch government organisation ICTU, it is intended to be neutral, just like Quality-time itself. It is designed for use by any organisation involved in the development of bespoke software.
 ## How to use this wiki?
-When starting with an empty report refer to the [[getting-started]] guide.
+When starting with an empty report refer to the [[Getting started]] guide.
 When already having a report and wanting to make it more effective, refer to [[Using-missing-metrics]] or the [[Configuring Metrics]] guide.
