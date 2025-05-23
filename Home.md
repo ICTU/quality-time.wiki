@@ -5,7 +5,7 @@ Welcome to the quality-time wiki!
 Most application dashboards and monitoring tools are meant to be used when the application is in operation or production.
 Quality-time is unique because it monitors the quality and quality care of software in development. It combines all sources in and around a build pipeline, repository and workflow board.
 ## Why Quality-time ?
-For both software development teams and their surrounding organisation, it can be a demanding task to keep delivery high qualty software that meets the respecitve quality requirements. Installing and configuring tools in the pipeline to scan the built software is one thing, but combining all the data and acting on the issues accordingliy is another thing.
+For both software development teams and their surrounding organisation, it can be a demanding task to keep delivery high quality software that meets the respective quality requirements. Installing and configuring tools in the pipeline to scan the built software is one thing, but combining all the data and acting on the issues accordingly is another thing.
 Quality-time saves time by guiding the focus of the software development team to what should be dealt with now and later.
 
 ## Why this wiki?
