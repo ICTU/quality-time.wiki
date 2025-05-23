@@ -1,4 +1,4 @@
 when creating a new report you should:
 - agree on response times
 - know the application that is being developed and decide on how to organise the Quality-time report (what subjects)
-- install the[[Using-missing-metrics]]
+- install the[[Using the missing metrics metric]]
