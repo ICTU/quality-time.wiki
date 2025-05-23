@@ -12,3 +12,6 @@ Quality-time saves time by guiding the focus of the software development team to
 While the [official documentation](https://quality-time.readthedocs.io/en/latest/) describes thoroughly how to deploy, develop and configure Quality-time, it can still be overwhelming to start from scratch. The official documentation does not provide guidance on where to start and how to apply and configure team agreements, the way of working and the targets of non-functional requirements in your quality report.
 
 While this wiki is mainly developed by employees of the Dutch government organisation ICTU, this wiki aims to be neutral as does Quality-time itself, so it can be used for all organisations that develop bespoke software.
+## How to use this wiki?
+When starting with an empty report refer to the [[getting-started]] guide.
+When already having a report and wanting to make it more effective, refer to [[Using-missing-metrics]] or the [[Configuring Metrics]] guide.
