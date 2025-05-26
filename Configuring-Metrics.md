@@ -26,7 +26,7 @@ Because the configuration needs to be done manually, it is advised to set a remi
 
 Go to the respective repository of the tool (for instance on GitHub) and change the above URL maintaining the part after the \#
 
-Below is a list of comments for commonly used sources tools
+Below is a list of suggested comments for commonly used sources (tools)
 
 | Tool                       | Comment                                                                                                                                                                                                                                           |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
