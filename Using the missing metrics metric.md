@@ -2,8 +2,9 @@ The [missing metrics metric](https://quality-time.readthedocs.io/en/latest/refer
 
 This metric can be used to notify the user if there are metrics in your report/subject, that could be added to provide more valuable insights.
 
-To do this properly, the user should tell Quality-time what stack is being used.
-The development team should first run thought the below list to identify which sources they use, before they can effectively configure the missing metrics metric.
+To do this properly, the user should tell Quality-time, by configuring the source of the missing metrics metric, what stack is being used in this project.
+
+To do so, the development team should run thought the below list to identify which sources are being used.
 
 The list of possible sources Quality-time can connect to.
 - [Sources](https://quality-time.readthedocs.io/en/latest/reference.html#sources)
@@ -15,7 +16,6 @@ The list of possible sources Quality-time can connect to.
     - [Azure DevOps Server](https://quality-time.readthedocs.io/en/latest/reference.html#azure-devops-server)
     - [Bandit](https://quality-time.readthedocs.io/en/latest/reference.html#bandit)
     - [Bitbucket](https://quality-time.readthedocs.io/en/latest/reference.html#bitbucket)
-    - [Calendar date](https://quality-time.readthedocs.io/en/latest/reference.html#calendar-date)
     - [Cargo Audit](https://quality-time.readthedocs.io/en/latest/reference.html#cargo-audit)
     - [Checkmarx CxSAST](https://quality-time.readthedocs.io/en/latest/reference.html#checkmarx-cxsast)
     - [Cobertura](https://quality-time.readthedocs.io/en/latest/reference.html#cobertura)
@@ -37,7 +37,6 @@ The list of possible sources Quality-time can connect to.
     - [Jenkins](https://quality-time.readthedocs.io/en/latest/reference.html#jenkins)
     - [Jenkins test report](https://quality-time.readthedocs.io/en/latest/reference.html#jenkins-test-report)
     - [Jira](https://quality-time.readthedocs.io/en/latest/reference.html#jira)
-    - [Manual number](https://quality-time.readthedocs.io/en/latest/reference.html#manual-number)
     - [NCover](https://quality-time.readthedocs.io/en/latest/reference.html#ncover)
     - [OJAudit](https://quality-time.readthedocs.io/en/latest/reference.html#ojaudit)
     - [OWASP Dependency-Check](https://quality-time.readthedocs.io/en/latest/reference.html#owasp-dependency-check)
@@ -45,7 +44,6 @@ The list of possible sources Quality-time can connect to.
     - [OpenVAS](https://quality-time.readthedocs.io/en/latest/reference.html#openvas)
     - [Performancetest-runner](https://quality-time.readthedocs.io/en/latest/reference.html#performancetest-runner)
     - [Pyupio Safety](https://quality-time.readthedocs.io/en/latest/reference.html#pyupio-safety)
-    - [Quality-time](https://quality-time.readthedocs.io/en/latest/reference.html#quality-time)
     - [Robot Framework](https://quality-time.readthedocs.io/en/latest/reference.html#robot-framework)
     - [Robot Framework Jenkins plugin](https://quality-time.readthedocs.io/en/latest/reference.html#robot-framework-jenkins-plugin)
     - [SARIF](https://quality-time.readthedocs.io/en/latest/reference.html#sarif)
