@@ -20,18 +20,18 @@ So in our example this would be 2
 
 ### Comment
 Because the configuration needs to be done manually, it is advised to set a reminder (this can be the calendar date metric) and put the following in the comment field (that can be found in the technical debt tab of the metric).
-> \<div>
-> \<a href="https://github.com/zaproxy/zaproxy/releases#:~:text=latest" target="_blank">Find the most recent version\</a>
-> \</div>
+> `\<div>`
+> `\<a href="https://github.com/zaproxy/zaproxy/releases#:~:text=latest" target="_blank">Find the most recent version\</a>`
+> `\</div>`
 
 Go to the respective repository of the tool (for instance on GitHub) and change the above URL maintaining the part after the \#
 
 Below is a list of suggested comments for commonly used sources (tools)
 
-| Tool                       | Comment                                                                                                                                                                                                                                           |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| OWASP dependency-check     | \<div><br>\<a href="https://github.com/dependency-check/DependencyCheck/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div> |
-| Deque axe core             | \<div><br>\<a href="https://github.com/dequelabs/axe-core/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div>               |
-| OWASP ZAP Zed Attack Proxy | \<div><br>\<a href="https://github.com/zaproxy/zaproxy/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div>                  |
-| Dependency-Track           | \<div><br>\<a href="https://github.com/DependencyTrack/dependency-track/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div> |
-| SonarQube                  | \<div><br>\<a href="https://github.com/SonarSource/sonarqube/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div>            |
+| Tool                       | Comment                                                                                                                                                                                                                                                   |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| OWASP dependency-check     | `\<div>`<br>`\<a href="https://github.com/dependency-check/DependencyCheck/releases#:~:text=latest" target="_blank">Find the most recent version\</a>`<br>`\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p>`<br>`\</div>` |
+| Deque axe core             | `\<div>`<br>`\<a href="https://github.com/dequelabs/axe-core/releases#:~:text=latest" target="_blank">Find the most recent version\</a>`<br>`\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p>`<br>`\</div>`               |
+| OWASP ZAP Zed Attack Proxy | \<div><br>\<a href="https://github.com/zaproxy/zaproxy/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div>                          |
+| Dependency-Track           | \<div><br>\<a href="https://github.com/DependencyTrack/dependency-track/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div>         |
+| SonarQube                  | \<div><br>\<a href="https://github.com/SonarSource/sonarqube/releases#:~:text=latest" target="_blank">Find the most recent version\</a><br>\<p>Patch versions are ignored. Yellow = minor update, Red = major update. \</p><br>\</div>                    |
