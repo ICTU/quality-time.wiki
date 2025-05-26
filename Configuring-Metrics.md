@@ -21,10 +21,9 @@ So in our example this would be 2
 ### Comment
 Because the configuration needs to be done manually, it is advised to set a reminder (this can be the calendar date metric) and put the following in the comment field (that can be found in the technical debt tab of the metric).
 
-> [!hoi]
-> `<div>`
-> ` <a href="https://github.com/zaproxy/zaproxy/releases#:~:text=latest" target="_blank">Find the most recent version</a>`
-> `</div>`
+```
+<a href="https://github.com/[repository]/[projectname]/releases#:~:text=latest" target="_blank">Find the most recent version</a>
+```
 
 Go to the respective repository of the tool (for instance on GitHub) and change the above URL maintaining the part after the \#
 
