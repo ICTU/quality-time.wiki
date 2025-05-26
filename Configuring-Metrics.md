@@ -1,6 +1,6 @@
 Tips to configure metrics.
 # General Metric configuration
-# Source names
+## Source names
 When configuring sources it is helpful if the name describes both the source type and the location.
 For instance, if you use an artefact stored in a GitLab pipeline job, give it the name: 
 > results.json (on GitLab)
