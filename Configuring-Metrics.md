@@ -10,4 +10,9 @@ For some metrics, like the failed CI-jobs, there is only a field that can be use
 ```
 ^(?!main).*$
 ```
+
+Below is an example of what this would look like.
+
 ![[Pasted image 20250526211307.png]]
+
+More info on this can be [found on Regular Expressions.info](https://www.regular-expressions.info/lookaround.html).
