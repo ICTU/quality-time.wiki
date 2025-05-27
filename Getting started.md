@@ -48,13 +48,15 @@ know the application that is being developed and its stack and decide on how to 
 - [Team](https://quality-time.readthedocs.io/en/latest/reference.html#team)
 
 https://quality-time.readthedocs.io/en/latest/reference.html#subjects
+# Step 2: Populate subjects with metrics
 
+Each subject should be configured with appropriate metrics. There are two approaches:
+- Include all available metrics (recommended for full coverage).
+- Select a subset of metrics relevant to the team’s focus.
+When choosing to include all possible metrics, consider installing the special metric "Missing Metrics" to identify gaps in metric coverage.  
 
-# Step 2: Fill subject with metrics
-you can either fill subject with all the metrics possible (recommended)
-or fill subjects with a sub-selection of metrics
+See: [Using the missing metrics metric](https://github.com/ICTU/quality-time/wiki/Using-the-missing-metrics-metric)
 
-consider installing the special metric: install the[[Using the missing metrics metric]]
 
 # Step 3: Organise donut chart dashboards and tags
 know what's important to measure, what non-functional requirements are important?
@@ -71,3 +73,11 @@ run through all non-informative metrics ( non blue) and decide togehter with the
 
 use the graphical example for this to understand what the metric will do
 
+## Step 5: Change layout for reporting
+A Quality-time report can be both a dynamic, near realtime report and a printed, static report.
+To serve both managing roles and developing roles, it is recommended to optimise the layout of a report and rearrange the content.
+- set the subjects in order of priority
+- for each subject, change the order of the metrics based on priority
+- set report title, subtitle and comment
+- set subject title, subtitle and comment for all subjects
+- rearrange donut charts 
