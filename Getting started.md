@@ -1,23 +1,23 @@
-## The Importance of Thoughtful Dashboard Design
+# The Importance of Thoughtful Dashboard Design
 An effective dashboard is more than a collection of charts and metrics — it is a carefully structured interface that directs attention to what matters most. Poorly designed dashboards often overwhelm users with excessive detail or visual clutter, making it difficult to locate relevant information or distinguish signal from noise. In contrast, the philosophy behind Quality-time is to focus attention on actionable, meaningful insights. By structuring dashboards around well-defined subjects, prioritising non-functional requirements, and clearly highlighting deviations that require attention, teams can ensure the dashboard becomes a reliable tool for decision-making rather than a passive collection of data. A well-designed dashboard enables development teams and stakeholders to respond quickly, stay aligned on quality goals, and maintain control over software health.
 
-## Drill-Down Functionality
+# Drill-Down Functionality
 Quality-time is designed to present a high-level overview of the overall software quality and quality care, while also enabling users to progressively explore potential areas of concern. This drill-down functionality is organised across three main levels.
-### Level 1: Donut Charts
+## Level 1: Donut Charts
 The top level consists of donut charts, offering a visual summary of the software’s quality and state of the quality care.
 
 ![[Pasted image 20250527103359.png]]
-### Level 2: Metrics
+## Level 2: Metrics
 At the second level, users can review individual metrics to identify which specific aspects may require further attention.
 
 ![[Pasted image 20250527103436.png]]
-### Level 3: Metric Entities
+## Level 3: Metric Entities
 The third level provides detailed information on the entities that contribute to a given metric, available under the “entities” tab.
 
 ![[Pasted image 20250527103525.png]]
 
 From this point, users can investigate the root cause of an issue in greater depth by following the provided source link to the relevant artefact or external system.
-## After Creating a New Report
+# After Creating a New Report
 Once a new Quality-time report has been created, the following steps are recommended to ensure effective configuration and alignment with the development context.
 
 # Step 1: Categorise the report using subjects
