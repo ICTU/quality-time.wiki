@@ -1,8 +1,54 @@
-After creating a new report, the following steps could be followed.
+## The Importance of Thoughtful Dashboard Design
+An effective dashboard is more than a collection of charts and metrics — it is a carefully structured interface that directs attention to what matters most. Poorly designed dashboards often overwhelm users with excessive detail or visual clutter, making it difficult to locate relevant information or distinguish signal from noise. In contrast, the philosophy behind Quality-time is to focus attention on actionable, meaningful insights. By structuring dashboards around well-defined subjects, prioritising non-functional requirements, and clearly highlighting deviations that require attention, teams can ensure the dashboard becomes a reliable tool for decision-making rather than a passive collection of data. A well-designed dashboard enables development teams and stakeholders to respond quickly, stay aligned on quality goals, and maintain control over software health.
+
+## Drill-Down Functionality
+Quality-time is designed to present a high-level overview of the overall software quality and quality care, while also enabling users to progressively explore potential areas of concern. This drill-down functionality is organised across three main levels.
+### Level 1: Donut Charts
+The top level consists of donut charts, offering a visual summary of the software’s quality and state of the quality care.
+
+![[Pasted image 20250527103359.png]]
+### Level 2: Metrics
+At the second level, users can review individual metrics to identify which specific aspects may require further attention.
+
+![[Pasted image 20250527103436.png]]
+### Level 3: Metric Entities
+The third level provides detailed information on the entities that contribute to a given metric, available under the “entities” tab.
+
+![[Pasted image 20250527103525.png]]
+
+From this point, users can investigate the root cause of an issue in greater depth by following the provided source link to the relevant artefact or external system.
+## After Creating a New Report
+Once a new Quality-time report has been created, the following steps are recommended to ensure effective configuration and alignment with the development context.
+
 # Step 1: Categorise the report using subjects
+Choosing a good structure for the report 
+
+Understand the application that is being developed, including its technology stack, and determine how to structure the Quality-time report accordingly.
+- Does the application include a front-end, back-end, or both?
+- Which subjects are relevant given the application’s architecture and development approach?
+
 know the application that is being developed and its stack and decide on how to organise the Quality-time report (what subjects)
 does the application have a front end or just a back end
 know the application that is being developed and its stack and decide on how to organise the Quality-time report (what subjects)
+
+- [Development environment](https://quality-time.readthedocs.io/en/latest/reference.html#development-environment)
+    - [Development tool](https://quality-time.readthedocs.io/en/latest/reference.html#development-tool)
+    - [Pipeline and/or job](https://quality-time.readthedocs.io/en/latest/reference.html#pipeline-and-or-job)
+- [Process](https://quality-time.readthedocs.io/en/latest/reference.html#process)
+    - [Backlog management](https://quality-time.readthedocs.io/en/latest/reference.html#backlog-management)
+    - [Development process](https://quality-time.readthedocs.io/en/latest/reference.html#development-process)
+    - [Operations process](https://quality-time.readthedocs.io/en/latest/reference.html#operations-process)
+    - [Test process](https://quality-time.readthedocs.io/en/latest/reference.html#test-process)
+- [Quality report](https://quality-time.readthedocs.io/en/latest/reference.html#quality-report)
+- [Software](https://quality-time.readthedocs.io/en/latest/reference.html#software)
+    - [Software documentation](https://quality-time.readthedocs.io/en/latest/reference.html#software-documentation)
+    - [Software source code](https://quality-time.readthedocs.io/en/latest/reference.html#software-source-code)
+    - [Software tests](https://quality-time.readthedocs.io/en/latest/reference.html#software-tests)
+- [Team](https://quality-time.readthedocs.io/en/latest/reference.html#team)
+
+https://quality-time.readthedocs.io/en/latest/reference.html#subjects
+
+
 # Step 2: Fill subject with metrics
 you can either fill subject with all the metrics possible (recommended)
 or fill subjects with a sub-selection of metrics
