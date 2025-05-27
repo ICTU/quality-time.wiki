@@ -12,12 +12,12 @@ After identifying the sources available for this software development project, t
 # List of possible sources Quality-time can connect to
 
 ## Java stack sources
-[Cobertura](https://quality-time.readthedocs.io/en/latest/reference.html#cobertura)
-[Cobertura Jenkins plugin](https://quality-time.readthedocs.io/en/latest/reference.html#cobertura-jenkins-plugin)
-[JUnit XML report](https://quality-time.readthedocs.io/en/latest/reference.html#junit-xml-report)
-[JaCoCo](https://quality-time.readthedocs.io/en/latest/reference.html#jacoco)
-[JaCoCo Jenkins plugin](https://quality-time.readthedocs.io/en/latest/reference.html#jacoco-jenkins-plugin)
-[OJAudit](https://quality-time.readthedocs.io/en/latest/reference.html#ojaudit)
+- [Cobertura](https://quality-time.readthedocs.io/en/latest/reference.html#cobertura)
+- [Cobertura Jenkins plugin](https://quality-time.readthedocs.io/en/latest/reference.html#cobertura-jenkins-plugin)
+- [JUnit XML report](https://quality-time.readthedocs.io/en/latest/reference.html#junit-xml-report)
+- [JaCoCo](https://quality-time.readthedocs.io/en/latest/reference.html#jacoco)
+- [JaCoCo Jenkins plugin](https://quality-time.readthedocs.io/en/latest/reference.html#jacoco-jenkins-plugin)
+- [OJAudit](https://quality-time.readthedocs.io/en/latest/reference.html#ojaudit)
 ## Python stack sources
 [Bandit](https://quality-time.readthedocs.io/en/latest/reference.html#bandit)
 [Pyupio Safety](https://quality-time.readthedocs.io/en/latest/reference.html#pyupio-safety)
