@@ -13,3 +13,20 @@ Although this wiki is primarily maintained by employees of the Dutch government 
 ## How to use this wiki?
 When starting with an empty report refer to the [[Getting started]] guide.
 When already having a report and wanting to make it more effective, refer to [[Using the missing metrics metric]] or the [[Configuring Metrics]] guide.
+
+## How does Quality-time work?
+Quality-time collects data from various sources within the development pipeline, focusing on the software development phase of a project.
+
+It monitors quality across three core categories:
+- **Software Quality** — focusing on non-functional requirements (NFRs)
+- **Quality of the Development Environment** — including development (ONT) and test (TST) stages
+- **Quality Assurance by the Team** — reflecting team practices and quality care
+
+Quality-time delivers value by providing:
+- Clear, executable actions based on team-configured thresholds
+- A consolidated view of critical information
+- Near real-time metrics, available 24/7
+- Support for managing and reducing technical debt
+- Customisable notifications and alerting rules
+
+![[Pasted image 20250527144339.png]]
