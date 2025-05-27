@@ -5,6 +5,8 @@ When configuring sources it is helpful if the name describes both the source typ
 For instance, if you use an artefact stored in a GitLab pipeline job, give it the name: 
 > results.json (on GitLab)
 
+In our example, the metric would look like below.
+![[Pasted image 20250527210142.png]]
 ## Inversion of regular expressions
 For some metrics, like the failed CI-jobs, there is only a field that can be used to ignore branches. If you want the metric to only include something, instead of ignoring you can apply the following regex.
 ```
