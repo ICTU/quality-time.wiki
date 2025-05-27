@@ -20,7 +20,7 @@ Quality-time collects data from various sources within the development pipeline,
 
 It monitors quality across three core categories:
 - **Software Quality** — focusing on non-functional requirements (NFRs)
-- **Quality of the Development Environment** — including development (ONT) and test (TST) stages
+- **Quality of the Development Environment** — including development (DEV) and test (TST) stages
 - **Quality Assurance by the Team** — reflecting team practices and quality care
 
 Quality-time delivers value by providing:
