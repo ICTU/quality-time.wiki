@@ -1,5 +1,3 @@
-Welcome to the quality-time wiki!
-[[Configuring Metrics]]
 # About this wiki
 ## Why this wiki?
 Although the [official documentation](https://quality-time.readthedocs.io/en/latest/) thoroughly describes how to deploy, develop, and configure Quality-time, newcomers may still find it challenging to begin using the tool effectively. 
@@ -30,4 +28,4 @@ Quality-time delivers value by providing:
 - Support for managing and reducing technical debt
 - Customisable notifications and alerting rules
 
-![[Pasted image 20250527144339.png]]
+[[Pasted image 20250527144339.png]]
