@@ -1,4 +1,4 @@
-Welcome to the quality-time wiki!
+Welcome to this marvellous quality-time wiki!
 [[Configuring Metrics]]
 # About this wiki
 ## Why this wiki?
