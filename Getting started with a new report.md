@@ -73,6 +73,10 @@ To serve both managing roles and developing roles, it is recommended to optimise
 - set subject title, subtitle and comment for all subjects
 - rearrange donut charts 
 
+tags can be used for multiple purposes
+reporting → non-functional requirements
+and as a short cut
+
 # Step 4: Organise alerting
 ## 4a. set teams hook
 Refer to the official documentation for instructions on configuring notifications:
