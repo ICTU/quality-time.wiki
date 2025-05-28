@@ -73,11 +73,19 @@ To serve both managing roles and developing roles, it is recommended to optimise
 
 # Step 4: Organise alerting
 ## 4a. set teams hook
-see manual 
-https://quality-time.readthedocs.io/en/latest/usage.html#notifications
-## 4b. agree on response times
-https://quality-time.readthedocs.io/en/latest/usage.html#desired-reaction-times
-## 4c. agree on thresholds
-run through all non-informative metrics ( non blue) and decide togehter with the development team members when the metric should alert (yellow) and what values are critical (red)
+Refer to the official documentation for instructions on configuring notifications:
 
+[Quality-time Notifications](https://quality-time.readthedocs.io/en/latest/usage.html#notifications)
+## 4b. agree on response times
+Define with the team how quickly alerts should be acted upon:
+
+[Desired Reaction Times](https://quality-time.readthedocs.io/en/latest/usage.html#desired-reaction-times)
+## 4c. agree on thresholds
+Review all metrics that are not purely informative (i.e. those not marked in blue). In collaboration with the development team:
+
+- Determine the threshold at which a metric should trigger a warning (yellow).
+    
+- Identify the values that should be considered critical (red).
+
+==TODO==
 use the graphical example for this to understand what the metric will do
