@@ -1,3 +1,5 @@
+# Assumptions
+Before starting a new report it is assumed that Quality-time has been deployed properly. Follow these instructions for the deployment: https://quality-time.readthedocs.io/en/latest/deployment.html
 # The importance of thoughtful dashboard design
 An effective dashboard is more than a collection of charts and metrics — it is a carefully structured interface that directs attention to what matters most. Poorly designed dashboards often overwhelm users with excessive detail or visual clutter, making it difficult to locate relevant information or distinguish signal from noise. 
 In contrast, the philosophy behind Quality-time is to focus attention on actionable, meaningful insights. By structuring dashboards around well-defined subjects, prioritising non-functional requirements, and clearly highlighting deviations that require attention, teams can ensure the dashboard becomes a reliable tool for decision-making rather than a passive collection of data. A well-designed dashboard enables development teams and stakeholders to respond quickly, stay aligned on quality goals, and maintain control over software health.
