@@ -6,7 +6,7 @@ Always remove the default ORDER BY clause since it is useless for these metrics 
 ### Rationale
 The statusCategory field groups workflow statuses into three standardised categories: _To Do_, _In Progress_, and _Done_. This provides a consistent and reliable way to query completed issues across different Jira workflows, regardless of how teams have named or configured their individual statuses.
 
-Filtering by status or resolution can produce inconsistent results, especially when teams use pcustom status names or do not consistently apply resolution values. Using statusCategory = Done helps ensure that queries remain robust and comparable across projects.
+Filtering by status or resolution can produce inconsistent results, especially when teams use custom status names or do not consistently apply resolution values. Using statusCategory = Done helps ensure that queries remain robust and comparable across projects.
 
 # Configuration of the Issues Metric
 
