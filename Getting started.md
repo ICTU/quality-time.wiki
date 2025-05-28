@@ -59,8 +59,17 @@ See: [Using the missing metrics metric](https://github.com/ICTU/quality-time/wik
 
 
 # Step 3: Organise donut chart dashboards and tags
-know what's important to measure, what non-functional requirements are important?
-what is important for management to see in the report (when exported for instance)
+- Determine which non-functional requirements (e.g. performance, security, maintainability) are most important to monitor.
+    
+- Consider which metrics or visualisations will be most useful when the report is shared with stakeholders, such as management, particularly in exported form.
+- 
+A Quality-time report can be both a dynamic, near realtime report and a printed, static report.
+To serve both managing roles and developing roles, it is recommended to optimise the layout of a report and rearrange the content.
+- set the subjects in order of priority
+- for each subject, change the order of the metrics based on priority
+- set report title, subtitle and comment
+- set subject title, subtitle and comment for all subjects
+- rearrange donut charts 
 
 # Step 4: Organise alerting
 ## 4a. set teams hook
@@ -72,12 +81,3 @@ https://quality-time.readthedocs.io/en/latest/usage.html#desired-reaction-times
 run through all non-informative metrics ( non blue) and decide togehter with the development team members when the metric should alert (yellow) and what values are critical (red)
 
 use the graphical example for this to understand what the metric will do
-
-## Step 5: Change layout for reporting
-A Quality-time report can be both a dynamic, near realtime report and a printed, static report.
-To serve both managing roles and developing roles, it is recommended to optimise the layout of a report and rearrange the content.
-- set the subjects in order of priority
-- for each subject, change the order of the metrics based on priority
-- set report title, subtitle and comment
-- set subject title, subtitle and comment for all subjects
-- rearrange donut charts 
