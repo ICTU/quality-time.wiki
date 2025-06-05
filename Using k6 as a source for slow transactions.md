@@ -1,0 +1,1 @@
+the results.json should contain the countains clause with a timestamp in it.
