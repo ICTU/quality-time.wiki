@@ -1,7 +1,7 @@
 The `results.json` file must include specific fields to be valid for use in Quality-time. In particular, the JSON object must contain a `contains` field.
 
 
-The correct JSON-output Quality-time requires is generated using the data that is passed to the handleSummary() function, see (https://grafana.com/docs/k6/latest/results-output/end-of-test/custom-summary/). For example:
+The correct JSON-output, Quality-time requires, is generated using the data that is passed to the handleSummary() function, see (https://grafana.com/docs/k6/latest/results-output/end-of-test/custom-summary/). For example:
  
 ```js
 export function handleSummary(data) {
