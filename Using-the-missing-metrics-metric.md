@@ -34,6 +34,7 @@ After identifying the sources available for this software development project, t
 ## Security scanning tools
 - [Anchore](https://quality-time.readthedocs.io/en/latest/reference.html#anchore)
 - [Anchore Jenkins plugin](https://quality-time.readthedocs.io/en/latest/reference.html#anchore-jenkins-plugin)
+- [Bandit](https://quality-time.readthedocs.io/en/latest/reference.html#bandit)
 - [Checkmarx CxSAST](https://quality-time.readthedocs.io/en/latest/reference.html#checkmarx-cxsast)
 - [Dependency-Track](https://quality-time.readthedocs.io/en/latest/reference.html#dependency-track)
 - [Harbor](https://quality-time.readthedocs.io/en/latest/reference.html#harbor)
