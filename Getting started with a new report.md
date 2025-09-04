@@ -55,10 +55,10 @@ https://quality-time.readthedocs.io/en/latest/reference.html#subjects
 Each subject should be configured with appropriate metrics. There are two approaches:
 - Include all available metrics (recommended for full coverage).
 - Select a subset of metrics relevant to the team’s focus.
+
 When choosing to include all possible metrics, consider installing the special metric "Missing Metrics" to identify gaps in metric coverage.  
 
-See: [Using the missing metrics metric](https://github.com/ICTU/quality-time/wiki/Using-the-missing-metrics-metric)
-
+⚠️ See: [Using the missing metrics metric](https://github.com/ICTU/quality-time/wiki/Using-the-missing-metrics-metric)
 
 # Step 3: Organise donut chart dashboards and tags
 - Determine which non-functional requirements (e.g. performance, security, maintainability) are most important to monitor.
