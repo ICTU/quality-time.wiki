@@ -17,4 +17,9 @@ Below is an example of what this would look like when you want the metric to onl
 
 ![[Pasted image 20250526211307.png]]
 
-More info on this can be [found on Regular Expressions.info](https://www.regular-expressions.info/lookaround.html).
+Example of set filters.
+
+![[qt filters.png]]
+
+
+More info on this can be [found on Regular Expressions.info](https://www.regular-expressions.info/lookaround.html).![[qt filters.png]]
