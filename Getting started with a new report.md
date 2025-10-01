@@ -60,6 +60,8 @@ Each subject should be configured with appropriate metrics. There are two approa
 
 See: [Using the missing metrics metric](https://github.com/ICTU/quality-time/wiki/Using-the-missing-metrics-metric)
 
+`Step 2a: Create a Quality Report subject and install the missing metrics metric and configure it based on the team's input regarding the stack and scanning tools in the pipeline`
+`Step 2b: Create the subject`
 # Step 3: Organise donut chart dashboards and tags
 - Determine which non-functional requirements (e.g. performance, security, maintainability) are most important to monitor.
     
