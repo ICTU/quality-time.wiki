@@ -37,3 +37,4 @@ Filtering by status or resolution can produce inconsistent results, especially w
 | Ready user story points                                     | `project = `**EXAMPLE-PROJECT**` AND type in (Story, Bug) AND "Story Points" is not EMPTY AND statusCategory != Done AND (sprint IS EMPTY OR sprint NOT IN openSprints())`                                                                         |
 ## Configuration of the Velocity Metric
 (is this section necessary??)
+Board id can be found in the URL when
