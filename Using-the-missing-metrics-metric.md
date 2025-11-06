@@ -22,6 +22,7 @@ After identifying the sources available for this software development project, t
 - [Bandit](https://quality-time.readthedocs.io/en/latest/reference.html#bandit)
 - [Pyupio Safety](https://quality-time.readthedocs.io/en/latest/reference.html#pyupio-safety)
 - [pip](https://quality-time.readthedocs.io/en/latest/reference.html#pip)
+- MyPy → Cobertura.XML
 ## Rust stack sources
 - [Cargo Audit](https://quality-time.readthedocs.io/en/latest/reference.html#cargo-audit)
 ## PHP stack sources
