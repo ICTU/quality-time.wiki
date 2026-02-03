@@ -7,7 +7,11 @@ Always remove the default ORDER BY clause since it is useless for these metrics 
 The statusCategory field groups workflow statuses into three standardised categories: _To Do_, _In Progress_, and _Done_. This provides a consistent and reliable way to query completed issues across different Jira workflows, regardless of how teams have named or configured their individual statuses.
 
 Filtering by status or resolution can produce inconsistent results, especially when teams use custom status names or do not consistently apply resolution values. Using statusCategory = Done helps ensure that queries remain robust and comparable across projects.
-
+## Configuration of the Velocity Metric
+The velocity metric works differently than the other Jira metrics because you do not need to supply a JQL query but only the board id of the Jira project.
+Board id can be found in the URL at the Active Sprint page from the respective Jira Project.
+![[Pasted image 20260203121937.png]]
+See [https://support.atlassian.com/jira-software-cloud/docs/what-is-a-jira-software-board/](https://support.atlassian.com/jira-software-cloud/docs/what-is-a-jira-software-board/ "Opens new window or tab") for more information.
 # Configuration of the Issues Metric
 
 | Metric name                                                 | Source Filter (issue query in JQL)                                                                                                                                                                                                                 |                                          |
@@ -35,6 +39,3 @@ Filtering by status or resolution can produce inconsistent results, especially w
 | User story points for ready items (that have been approved) | `project = `**EXAMPLE-PROJECT**` AND type in (Story, Bug) AND "Story Points" is not EMPTY AND statusCategory != Done AND (sprint IS EMPTY OR sprint NOT IN openSprints()) AND "Ready status" = "<font color = \"#888720\"><b>Approved</b></font>"` |     |
 | Ready user story points                                     | `project = `**EXAMPLE-PROJECT**` AND type in (Story, Bug) AND "Story Points" is not EMPTY AND statusCategory != Done AND (sprint IS EMPTY OR sprint NOT IN openSprints())`                                                                         |     |
 | Total story points for technical debt issues                | `project = `**EXAMPLE-PROJECT**` AND statusCategory != Done AND (labels in (TechnicalDebt, tech-dept, technicaldebt) OR "Epic Link" = `**EXAMPLE-ISSUEKEY**`)`                                                                                     |     |
-## Configuration of the Velocity Metric
-(is this section necessary??)
-Board id can be found in the URL when
