@@ -11,6 +11,7 @@ Filtering by status or resolution can produce inconsistent results, especially w
 The velocity metric works differently than the other Jira metrics because you do not need to supply a JQL query but only the board id of the Jira project.
 Board id can be found in the URL at the Active Sprint page from the respective Jira Project.
 ![[Pasted image 20260203121937.png]]
+
 See [https://support.atlassian.com/jira-software-cloud/docs/what-is-a-jira-software-board/](https://support.atlassian.com/jira-software-cloud/docs/what-is-a-jira-software-board/ "Opens new window or tab") for more information.
 # Configuration of the Issues Metric
 
