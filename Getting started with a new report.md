@@ -4,6 +4,15 @@ Before starting a new report it is assumed that Quality-time has been deployed p
 An effective dashboard is more than a collection of charts and metrics — it is a carefully structured interface that directs attention to what matters most. Poorly designed dashboards often overwhelm users with excessive detail or visual clutter, making it difficult to locate relevant information or distinguish signal from noise. 
 In contrast, the philosophy behind Quality-time is to focus attention on actionable, meaningful insights. By structuring dashboards around well-defined subjects, prioritising non-functional requirements, and clearly highlighting deviations that require attention, teams can ensure the dashboard becomes a reliable tool for decision-making rather than a passive collection of data. A well-designed dashboard enables development teams and stakeholders to respond quickly, stay aligned on quality goals, and maintain control over software health.
 
+# Understanding Reports
+Per installation of Quality-time there is one main screen that can contain several reports (dashboards). The top-level report also shows donut charts. These charts collect data from all underlying reports.
+The below image depicts how information is collected from individual reports to the top level report. The top level report can be seen as a summary of all underlying reports in this Quality-time instance.
+![[Pasted image 20260304115457.png]]
+
+# Create reports based on responsibility
+Teams are free to create multiple reports for various reasons. One could create a report for the front end and one for the back end software, for instance. 
+However, it is advised to create a report based on responsibility. If one team is responsible for the quality of both the front end and the back end software, a single report makes it easier for this team to focus their attention on the right priorities.
+
 # Drill-Down Functionality
 Quality-time is designed to present a high-level overview of the overall software quality and quality care, while also enabling users to progressively explore potential areas of concern. This drill-down functionality is organised across three main levels.
 ## Level 1: Donut Charts
