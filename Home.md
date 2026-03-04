@@ -1,3 +1,6 @@
+# Directions
+
+* I want to help developing Quality-time → please refer to [Developer Manual](https://quality-time.readthedocs.io/en/latest/development.html)
 # About this wiki
 ## Why this wiki?
 Although the [official documentation](https://quality-time.readthedocs.io/en/latest/) thoroughly describes how to deploy, develop, and configure Quality-time, newcomers may still find it challenging to begin using the tool effectively. 
