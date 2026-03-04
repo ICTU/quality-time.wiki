@@ -1,11 +1,11 @@
 # Directions
 
-* If you are a user and you have discovered a bug → please report it here [Create new bug report](https://github.com/ICTU/quality-time/issues/new?template=01-bug-report.md)
-* If you are a user and you would like to request a new feature → please request it here [https://github.com/ICTU/quality-time/issues/new?template=02-feature-request.md](https://github.com/ICTU/quality-time/issues/new?template=02-feature-request.md)
-* If you want to be a contributor who wants to help developing Quality-time → please refer to the [Developer Manual](https://quality-time.readthedocs.io/en/latest/development.html)
-* If you are an operator or DevOps engineer who want to deploy Quality-time → please refer to the https://quality-time.readthedocs.io/en/latest/deployment.html
-* If you want to understand the software architecture and how each component works → please refer to https://quality-time.readthedocs.io/en/latest/software.html
-* If you are a user and would like to understand the basics about reports and metrics → refer to https://quality-time.readthedocs.io/en/latest/usage.html
+* If you are a user and you have discovered a bug → please report it here [create a new bug report](https://github.com/ICTU/quality-time/issues/new?template=01-bug-report.md)
+* If you are a user and you would like to request a new feature → please [request a new feature](https://github.com/ICTU/quality-time/issues/new?template=02-feature-request.md)
+* If you want to be a contributor who wants to help developing Quality-time → please refer to the [developer manual](https://quality-time.readthedocs.io/en/latest/development.html)
+* If you are an operator or DevOps engineer who want to deploy Quality-time → please refer to the [deployment manual](https://quality-time.readthedocs.io/en/latest/deployment.html)
+* If you want to understand the software architecture and how each component works → please refer to [software manual](https://quality-time.readthedocs.io/en/latest/software.html)
+* If you are a user and would like to understand the basics about reports and metrics → refer to [user reference manual](https://quality-time.readthedocs.io/en/latest/usage.html)
 * If you are a user and you need advice on good practices on how to configure reports and metrics, refer to this wiki! 
 # About this wiki
 ## Why this wiki?
